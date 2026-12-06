@@ -1,0 +1,16 @@
+# Phần mềm quản lý, theo dõi nhiệm vụ các cơ quan, đơn vị cấp xã
+
+Phần mềm chạy trên Windows giúp Văn phòng Đảng uỷ xã quản lý văn bản chỉ đạo, giao và theo dõi nhiệm vụ của các cơ quan, đơn vị; nhắc việc khi đến hạn, quá hạn; thống kê và xuất báo cáo (Excel, PDF, in trực tiếp); sao lưu, khôi phục dữ liệu.
+
+## Tải về
+
+Vào mục **[Releases](https://github.com/Bi2702/QuanLyTask/releases/latest)**, tải tệp `Quản lý nhiệm vụ cấp xã Setup 1.0.0.exe` rồi chạy để cài đặt.
+
+- Yêu cầu: Windows 10/11 64-bit.
+- Dữ liệu lưu ngay trên máy tính, không gửi ra ngoài. Đọc văn bản PDF (kể cả bản scan) được xử lý trên máy.
+- Phân tích bằng AI là tính năng tùy chọn, mặc định tắt, chỉ gửi khi người dùng bấm xác nhận cho từng văn bản.
+- Trình cài đặt chưa ký số nên Windows có thể hiện cảnh báo SmartScreen: bấm **Thông tin thêm → Vẫn chạy**.
+
+## Bản quyền
+
+Bản quyền © 2026 Lê Cường Việt — Văn phòng Đảng uỷ xã Kon Plông.

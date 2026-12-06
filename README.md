@@ -4,7 +4,7 @@ Phần mềm chạy trên Windows giúp Văn phòng Đảng uỷ xã quản lý 
 
 ## Tải về
 
-Vào mục **[Releases](https://github.com/Bi2702/QuanLyTask/releases/latest)**, tải tệp `Quản lý nhiệm vụ cấp xã Setup 1.0.0.exe` rồi chạy để cài đặt.
+Vào mục **[Releases](https://github.com/Bi2702/QuanLyTask/releases/latest)**, tải tệp `QuanLyTask-Setup-<phiên bản>.exe` (ví dụ `QuanLyTask-Setup-1.0.0.exe`) rồi chạy để cài đặt. Cài bản mới đè lên bản cũ thì dữ liệu được giữ nguyên.
 
 - Yêu cầu: Windows 10/11 64-bit.
 - Dữ liệu lưu ngay trên máy tính, không gửi ra ngoài. Đọc văn bản PDF (kể cả bản scan) được xử lý trên máy.
